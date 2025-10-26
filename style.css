@@ -1,0 +1,136 @@
+/* Reset and base styling */
+/* Reset and base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+/* Background setup */
+#main {
+  width: 100%;
+  height: 100vh;
+  background-color: #b7d3b7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main panel */
+#panel {
+  width: 80%;
+  height: 80%;
+  background-color: #b7d3b7;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top control bar */
+#ptop {
+  flex: 0 0 60px;
+  background-color: #3c553c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  color: white;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Top bar elements */
+.elem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.elem h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.box {
+  padding: 6px 12px;
+  min-width: 40px;
+  text-align: center;
+  background-color: white;
+  border-radius: 6px;
+  color: #3c553c;
+  font-weight: 700;
+}
+
+/* Bottom bubble area */
+#pbtm {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: flex-start;
+  overflow-y: auto;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* Bubble design */
+.bubble {
+  width: 50px;
+  height: 50px;
+  background-color: #3c553c;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  user-select: none;
+}
+
+.bubble:hover {
+  transform: scale(1.1);
+}
+
+/* Game over text */
+#pbtm h1, #pbtm h2 {
+  width: 100%;
+  text-align: center;
+  color: #3c553c;
+}
+
+#pbtm button {
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #3c553c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  display: block;
+}
+
+#pbtm button:hover {
+  transform: scale(1.05);
+}
+
+.info {
+  text-align: center;
+  font-weight: 600;
+  color: #3a58a8;
+  margin-bottom: 10px;
+}
